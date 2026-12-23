@@ -4,7 +4,7 @@
 
 ![映像から選んだ12の場面](scenes.jpg)
 
-[動画をダウンロードする](../../raw/video/hajimemashite.mp4)（1920×1080、音つき、95 MB）
+[動画をダウンロードする](https://github.com/masseater/hajimemashite/raw/video/hajimemashite.mp4)（1920×1080、音つき、95 MB）
 
 ## 手元で動画を生成する
 
